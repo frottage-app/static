@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6022,
-    "pure_prompt": "sound wave particles, with something, nice background"
+    "image_id": 6026,
+    "pure_prompt": "fata morgana"
   },
   "desktop": {
-    "image_id": 6023,
-    "pure_prompt": "hybrid phenomena, high viscosity"
+    "image_id": 6025,
+    "pure_prompt": "fata morgana"
   },
   "desktop-light": {
-    "image_id": 6024,
-    "pure_prompt": "draft the dream"
+    "image_id": 6027,
+    "pure_prompt": "fantastic abstract 3d graffiti, detailed, octane render, depth of field in graffiti"
   }
 }
