@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6020,
-    "pure_prompt": "splash screen, pixel art, other world"
+    "image_id": 6022,
+    "pure_prompt": "sound wave particles, with something, nice background"
   },
   "desktop": {
-    "image_id": 6019,
-    "pure_prompt": "splash screen, pixel art, other world"
+    "image_id": 6023,
+    "pure_prompt": "hybrid phenomena, high viscosity"
   },
   "desktop-light": {
-    "image_id": 6021,
-    "pure_prompt": "Groovy labyrinth"
+    "image_id": 6024,
+    "pure_prompt": "draft the dream"
   }
 }
