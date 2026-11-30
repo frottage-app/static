@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6026,
-    "pure_prompt": "fata morgana"
+    "image_id": 6029,
+    "pure_prompt": "intricate vital tree landscape, mighty, mystery, juicy"
   },
   "desktop": {
-    "image_id": 6025,
-    "pure_prompt": "fata morgana"
+    "image_id": 6028,
+    "pure_prompt": "intricate vital tree landscape, mighty, mystery, juicy"
   },
   "desktop-light": {
-    "image_id": 6027,
-    "pure_prompt": "fantastic abstract 3d graffiti, detailed, octane render, depth of field in graffiti"
+    "image_id": 6030,
+    "pure_prompt": "home of future and present"
   }
 }
