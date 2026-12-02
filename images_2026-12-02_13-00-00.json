@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6038,
+    "pure_prompt": "earthy crust"
+  },
+  "desktop": {
+    "image_id": 6037,
+    "pure_prompt": "earthy crust"
+  },
+  "desktop-light": {
+    "image_id": 6039,
+    "pure_prompt": "intricate liquid abstract machine, color blocking"
+  }
+}
