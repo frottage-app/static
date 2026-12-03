@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6038,
-    "pure_prompt": "earthy crust"
+    "image_id": 6041,
+    "pure_prompt": "Fantasy illustration, magnificent, dreamy fairyland, van dyke brown and permanent rose background, flowing clouds and fog, Eastern style, intricate lines."
   },
   "desktop": {
-    "image_id": 6037,
-    "pure_prompt": "earthy crust"
+    "image_id": 6042,
+    "pure_prompt": "Fantasy illustration, magnificent, dreamy fairyland, permanent green and rose madder genuine background, flowing clouds and fog, Eastern style, intricate lines."
   },
   "desktop-light": {
-    "image_id": 6039,
-    "pure_prompt": "intricate liquid abstract machine, color blocking"
+    "image_id": 6040,
+    "pure_prompt": "neo vortex, whimsical illustration, isometric"
   }
 }
