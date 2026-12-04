@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6043,
-    "pure_prompt": "Microsphere"
+    "image_id": 6046,
+    "pure_prompt": "Anticrepuscular Voronois"
   },
   "desktop": {
-    "image_id": 6044,
-    "pure_prompt": "Microsphere"
+    "image_id": 6048,
+    "pure_prompt": "Anticrepuscular Voronois"
   },
   "desktop-light": {
-    "image_id": 6045,
-    "pure_prompt": "firewatch style, mountains, nature"
+    "image_id": 6047,
+    "pure_prompt": "nostalgic playful landscape, comic, peaceful day"
   }
 }
