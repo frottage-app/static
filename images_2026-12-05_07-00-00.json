@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6051,
+    "pure_prompt": "antimatter, antisymmetry, wallpaper"
+  },
+  "desktop": {
+    "image_id": 6050,
+    "pure_prompt": "antimatter, antisymmetry, wallpaper"
+  },
+  "desktop-light": {
+    "image_id": 6049,
+    "pure_prompt": "fata morgana, brightness overload"
+  }
+}
