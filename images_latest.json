@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6051,
-    "pure_prompt": "antimatter, antisymmetry, wallpaper"
+    "image_id": 6054,
+    "pure_prompt": "symmetrical quadranon mirror fusion"
   },
   "desktop": {
-    "image_id": 6050,
-    "pure_prompt": "antimatter, antisymmetry, wallpaper"
+    "image_id": 6052,
+    "pure_prompt": "symmetrical quadranon mirror fusion"
   },
   "desktop-light": {
-    "image_id": 6049,
-    "pure_prompt": "fata morgana, brightness overload"
+    "image_id": 6053,
+    "pure_prompt": "adventure in a biomechanical landscape"
   }
 }
