@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6055,
+    "pure_prompt": "zentastic symmetry"
+  },
+  "desktop": {
+    "image_id": 6056,
+    "pure_prompt": "zentastic symmetry"
+  },
+  "desktop-light": {
+    "image_id": 6057,
+    "pure_prompt": "deep jungle japanorama, hyperrealistic, turquoise, mauve sky"
+  }
+}
