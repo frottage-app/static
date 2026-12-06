@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6064,
+    "pure_prompt": "abstraction of being sucked into the hyperconciousness, octane render, blender"
+  },
+  "desktop": {
+    "image_id": 6066,
+    "pure_prompt": "natural groovy patterns"
+  },
+  "desktop-light": {
+    "image_id": 6065,
+    "pure_prompt": "cauliflower outpost"
+  }
+}
