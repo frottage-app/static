@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6055,
-    "pure_prompt": "zentastic symmetry"
+    "image_id": 6058,
+    "pure_prompt": "Origami particles"
   },
   "desktop": {
-    "image_id": 6056,
-    "pure_prompt": "zentastic symmetry"
+    "image_id": 6060,
+    "pure_prompt": "Origami particles"
   },
   "desktop-light": {
-    "image_id": 6057,
-    "pure_prompt": "deep jungle japanorama, hyperrealistic, turquoise, mauve sky"
+    "image_id": 6059,
+    "pure_prompt": "Japanorama"
   }
 }
