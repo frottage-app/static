@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6070,
-    "pure_prompt": "Quantum mechanics"
+    "image_id": 6075,
+    "pure_prompt": "Chaos, but calm"
   },
   "desktop": {
-    "image_id": 6072,
-    "pure_prompt": "Quantum mechanics"
+    "image_id": 6073,
+    "pure_prompt": "Chaos, but calm"
   },
   "desktop-light": {
-    "image_id": 6071,
-    "pure_prompt": "Global Tyndall illumination, matte carmine on white shape and structure, cinematic"
+    "image_id": 6074,
+    "pure_prompt": "the tiny work of what we can"
   }
 }
