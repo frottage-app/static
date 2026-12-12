@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6091,
+    "pure_prompt": "genetic logarithm"
+  },
+  "desktop": {
+    "image_id": 6093,
+    "pure_prompt": "abstract elegant thought patterns, low detail"
+  },
+  "desktop-light": {
+    "image_id": 6092,
+    "pure_prompt": "mechanical dream"
+  }
+}
