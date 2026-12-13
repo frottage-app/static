@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6095,
+    "pure_prompt": "fertile"
+  },
+  "desktop": {
+    "image_id": 6094,
+    "pure_prompt": "fertile"
+  },
+  "desktop-light": {
+    "image_id": 6096,
+    "pure_prompt": "cute but professional little spaceship crashed on planet with strange plants, daytime, light sky, comic style"
+  }
+}
