@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6099,
-    "pure_prompt": "graph algorithm, mellow, few details, painted by very patient artist"
+    "image_id": 6101,
+    "pure_prompt": "the gap between atmospheres"
   },
   "desktop": {
-    "image_id": 6097,
-    "pure_prompt": "halocenic hallucination"
+    "image_id": 6100,
+    "pure_prompt": "the gap between atmospheres"
   },
   "desktop-light": {
-    "image_id": 6098,
-    "pure_prompt": "Groovy time travel, abstract flat"
+    "image_id": 6102,
+    "pure_prompt": "natural vector field, natural light, peaceful, romantic, high definition details, in the style of illustration"
   }
 }
