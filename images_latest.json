@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6109,
-    "pure_prompt": "Micromacro"
+    "image_id": 6114,
+    "pure_prompt": "Macrosphere"
   },
   "desktop": {
-    "image_id": 6110,
-    "pure_prompt": "Micromacro"
+    "image_id": 6113,
+    "pure_prompt": "future macro"
   },
   "desktop-light": {
-    "image_id": 6111,
-    "pure_prompt": "draft the dream"
+    "image_id": 6112,
+    "pure_prompt": "fantastic abstract 3d graffiti, detailed, octane render, depth of field in graffiti"
   }
 }
