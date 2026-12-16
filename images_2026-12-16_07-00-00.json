@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6106,
+    "pure_prompt": "digital virtual calligraffiti Impala"
+  },
+  "desktop": {
+    "image_id": 6107,
+    "pure_prompt": "digital virtual calligraffiti Yak"
+  },
+  "desktop-light": {
+    "image_id": 6108,
+    "pure_prompt": "Groovy labyrinth"
+  }
+}
