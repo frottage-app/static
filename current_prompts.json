@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6116,
-    "pure_prompt": "Cyclomatic complexity, 3d, octane render"
+    "image_id": 6119,
+    "pure_prompt": "notropic exepidition"
   },
   "desktop": {
-    "image_id": 6115,
-    "pure_prompt": "macro fingerprint pattern in dust, enigma, labyrinth, vector style"
+    "image_id": 6120,
+    "pure_prompt": "notropic exepidition"
   },
   "desktop-light": {
-    "image_id": 6117,
-    "pure_prompt": "home of future and present"
+    "image_id": 6118,
+    "pure_prompt": "daytime,isometric,,,3d blender, civilization, past or future, hyperrealistic, HYPERLUMINECENSE"
   }
 }

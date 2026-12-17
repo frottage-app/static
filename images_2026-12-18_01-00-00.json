@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6119,
+    "pure_prompt": "notropic exepidition"
+  },
+  "desktop": {
+    "image_id": 6120,
+    "pure_prompt": "notropic exepidition"
+  },
+  "desktop-light": {
+    "image_id": 6118,
+    "pure_prompt": "daytime,isometric,,,3d blender, civilization, past or future, hyperrealistic, HYPERLUMINECENSE"
+  }
+}
