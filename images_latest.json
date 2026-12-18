@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6129,
-    "pure_prompt": "a dream within a dream within a Eel"
+    "image_id": 6130,
+    "pure_prompt": "Magnetic configuration, octane render"
   },
   "desktop": {
-    "image_id": 6128,
-    "pure_prompt": "A groovy desktop wallpaper for dry runs"
+    "image_id": 6132,
+    "pure_prompt": "future visions"
   },
   "desktop-light": {
-    "image_id": 6127,
-    "pure_prompt": "neo vortex, whimsical illustration, isometric"
+    "image_id": 6131,
+    "pure_prompt": "firewatch style, mountains, nature"
   }
 }
