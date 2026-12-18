@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6125,
-    "pure_prompt": "neo vortex"
+    "image_id": 6129,
+    "pure_prompt": "a dream within a dream within a Eel"
   },
   "desktop": {
-    "image_id": 6126,
-    "pure_prompt": "neo vortex"
+    "image_id": 6128,
+    "pure_prompt": "A groovy desktop wallpaper for dry runs"
   },
   "desktop-light": {
-    "image_id": 6124,
-    "pure_prompt": "intricate liquid abstract machine, color blocking"
+    "image_id": 6127,
+    "pure_prompt": "neo vortex, whimsical illustration, isometric"
   }
 }
