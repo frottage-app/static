@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6135,
+    "pure_prompt": "Eternal now"
+  },
+  "desktop": {
+    "image_id": 6134,
+    "pure_prompt": "Eternal now"
+  },
+  "desktop-light": {
+    "image_id": 6133,
+    "pure_prompt": "nostalgic playful landscape, comic, peaceful day"
+  }
+}
