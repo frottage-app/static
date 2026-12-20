@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6149,
+    "pure_prompt": "permanent green planet"
+  },
+  "desktop": {
+    "image_id": 6148,
+    "pure_prompt": "cute spinach satellite, pixel art"
+  },
+  "desktop-light": {
+    "image_id": 6150,
+    "pure_prompt": "rotten computers, pixel art, cute"
+  }
+}

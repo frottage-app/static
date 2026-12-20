@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6147,
-    "pure_prompt": "harmonious chaos, fragmental tessalations, nano particles, high resolution, 4k"
+    "image_id": 6149,
+    "pure_prompt": "permanent green planet"
   },
   "desktop": {
-    "image_id": 6146,
-    "pure_prompt": "there is a nice way to create computronium"
+    "image_id": 6148,
+    "pure_prompt": "cute spinach satellite, pixel art"
   },
   "desktop-light": {
-    "image_id": 6145,
-    "pure_prompt": "Japanorama"
+    "image_id": 6150,
+    "pure_prompt": "rotten computers, pixel art, cute"
   }
 }
