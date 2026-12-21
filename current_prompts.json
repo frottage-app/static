@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6154,
-    "pure_prompt": "fluid simulation, tesselation"
+    "image_id": 6158,
+    "pure_prompt": "psychedelic wallpaper patterns, low detail"
   },
   "desktop": {
-    "image_id": 6155,
-    "pure_prompt": "Curious Exploration"
+    "image_id": 6156,
+    "pure_prompt": "psychedelic wallpaper patterns, low detail"
   },
   "desktop-light": {
-    "image_id": 6153,
-    "pure_prompt": "cabbage outpost"
+    "image_id": 6157,
+    "pure_prompt": "Voronoi conciousness"
   }
 }
