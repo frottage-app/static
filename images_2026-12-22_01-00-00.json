@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6154,
+    "pure_prompt": "fluid simulation, tesselation"
+  },
+  "desktop": {
+    "image_id": 6155,
+    "pure_prompt": "Curious Exploration"
+  },
+  "desktop-light": {
+    "image_id": 6153,
+    "pure_prompt": "cabbage outpost"
+  }
+}

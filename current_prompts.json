@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6149,
-    "pure_prompt": "permanent green planet"
+    "image_id": 6154,
+    "pure_prompt": "fluid simulation, tesselation"
   },
   "desktop": {
-    "image_id": 6148,
-    "pure_prompt": "cute spinach satellite, pixel art"
+    "image_id": 6155,
+    "pure_prompt": "Curious Exploration"
   },
   "desktop-light": {
-    "image_id": 6150,
-    "pure_prompt": "rotten computers, pixel art, cute"
+    "image_id": 6153,
+    "pure_prompt": "cabbage outpost"
   }
 }
