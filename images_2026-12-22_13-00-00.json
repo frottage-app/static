@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6161,
+    "pure_prompt": "poster graphic in the style of vintage poster from the 80s"
+  },
+  "desktop": {
+    "image_id": 6159,
+    "pure_prompt": "beautiful otherness"
+  },
+  "desktop-light": {
+    "image_id": 6160,
+    "pure_prompt": "Global Tyndall illumination, matte prussian blue on white shape and structure, cinematic"
+  }
+}
