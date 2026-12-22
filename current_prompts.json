@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6161,
-    "pure_prompt": "poster graphic in the style of vintage poster from the 80s"
+    "image_id": 6163,
+    "pure_prompt": "turbulence in two phases, blotches of liquid paint, multifacetted"
   },
   "desktop": {
-    "image_id": 6159,
-    "pure_prompt": "beautiful otherness"
+    "image_id": 6164,
+    "pure_prompt": "altered state"
   },
   "desktop-light": {
-    "image_id": 6160,
-    "pure_prompt": "Global Tyndall illumination, matte prussian blue on white shape and structure, cinematic"
+    "image_id": 6162,
+    "pure_prompt": "the tiny work of what we can"
   }
 }
