@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6165,
+    "pure_prompt": "liquid time, sand, illustration, fantastic geometric forest"
+  },
+  "desktop": {
+    "image_id": 6166,
+    "pure_prompt": "liquid time, sand, illustration, fantastic geometric forest"
+  },
+  "desktop-light": {
+    "image_id": 6167,
+    "pure_prompt": "Boring Ecosystem, mid day"
+  }
+}
