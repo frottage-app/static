@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6172,
+    "pure_prompt": "calm and trippy Raccoon with big pupils hypnotizing you, facing you full screen. hypnotizing patterns in background. easy colors."
+  },
+  "desktop": {
+    "image_id": 6171,
+    "pure_prompt": "calm and trippy Buffalo with big pupils hypnotizing you, facing you full screen. hypnotizing patterns in background. easy colors."
+  },
+  "desktop-light": {
+    "image_id": 6173,
+    "pure_prompt": "an illustration, showing a hundred peaks tightly packed, mellow"
+  }
+}
