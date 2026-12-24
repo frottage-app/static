@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6177,
+    "pure_prompt": "christmas intricate abstract liquid machine, cinematic"
+  },
+  "desktop": {
+    "image_id": 6179,
+    "pure_prompt": "christmas intricate abstract liquid machine, cinematic"
+  },
+  "desktop-light": {
+    "image_id": 6178,
+    "pure_prompt": "christmas Elegant and minimalistic logo of a proud confusing cute creature. color accents. The design should have a modern style, with a focus on simplicity and elegance. The background is white."
+  }
+}
