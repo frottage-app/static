@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6188,
-    "pure_prompt": "christmas tesselation"
+    "image_id": 6189,
+    "pure_prompt": "christmas Psychedelic landscape, friendly, idyllic, strong colors, intricate detail"
   },
   "desktop": {
-    "image_id": 6187,
-    "pure_prompt": "christmas tesselation"
+    "image_id": 6191,
+    "pure_prompt": "christmas Psychedelic landscape, friendly, idyllic, strong colors, intricate detail"
   },
   "desktop-light": {
-    "image_id": 6186,
-    "pure_prompt": "christmas Groovy time travel, abstract flat"
+    "image_id": 6190,
+    "pure_prompt": "christmas natural vector field, natural light, peaceful, romantic, high definition details, in the style of illustration"
   }
 }
