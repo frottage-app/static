@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6184,
-    "pure_prompt": "christmas vortex spiral ghost, fuchsia gradient lineup"
+    "image_id": 6188,
+    "pure_prompt": "christmas tesselation"
   },
   "desktop": {
-    "image_id": 6183,
-    "pure_prompt": "christmas vortex spiral ghost, vermilion gradient lineup"
+    "image_id": 6187,
+    "pure_prompt": "christmas tesselation"
   },
   "desktop-light": {
-    "image_id": 6185,
-    "pure_prompt": "christmas cute but professional little spaceship crashed on planet with strange plants, daytime, light sky, comic style"
+    "image_id": 6186,
+    "pure_prompt": "christmas Groovy time travel, abstract flat"
   }
 }

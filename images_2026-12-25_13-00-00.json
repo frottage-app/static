@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6188,
+    "pure_prompt": "christmas tesselation"
+  },
+  "desktop": {
+    "image_id": 6187,
+    "pure_prompt": "christmas tesselation"
+  },
+  "desktop-light": {
+    "image_id": 6186,
+    "pure_prompt": "christmas Groovy time travel, abstract flat"
+  }
+}
