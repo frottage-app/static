@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6189,
-    "pure_prompt": "christmas Psychedelic landscape, friendly, idyllic, strong colors, intricate detail"
+    "image_id": 6193,
+    "pure_prompt": "christmas synesthesia, abstract, psychedelic"
   },
   "desktop": {
-    "image_id": 6191,
-    "pure_prompt": "christmas Psychedelic landscape, friendly, idyllic, strong colors, intricate detail"
+    "image_id": 6192,
+    "pure_prompt": "christmas synesthesia, abstract, psychedelic"
   },
   "desktop-light": {
-    "image_id": 6190,
-    "pure_prompt": "christmas natural vector field, natural light, peaceful, romantic, high definition details, in the style of illustration"
+    "image_id": 6194,
+    "pure_prompt": "christmas harmonious chaos, fragmental tesselations, 3d"
   }
 }
