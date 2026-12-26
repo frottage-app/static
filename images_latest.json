@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6193,
-    "pure_prompt": "christmas synesthesia, abstract, psychedelic"
+    "image_id": 6196,
+    "pure_prompt": "christmas collision of fire and water, psychedelic art"
   },
   "desktop": {
-    "image_id": 6192,
-    "pure_prompt": "christmas synesthesia, abstract, psychedelic"
+    "image_id": 6197,
+    "pure_prompt": "christmas collision of fire and water, psychedelic art"
   },
   "desktop-light": {
-    "image_id": 6194,
-    "pure_prompt": "christmas harmonious chaos, fragmental tesselations, 3d"
+    "image_id": 6195,
+    "pure_prompt": "christmas Groovy labyrinth"
   }
 }

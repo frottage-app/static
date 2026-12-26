@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6196,
+    "pure_prompt": "christmas collision of fire and water, psychedelic art"
+  },
+  "desktop": {
+    "image_id": 6197,
+    "pure_prompt": "christmas collision of fire and water, psychedelic art"
+  },
+  "desktop-light": {
+    "image_id": 6195,
+    "pure_prompt": "christmas Groovy labyrinth"
+  }
+}
