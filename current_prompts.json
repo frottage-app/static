@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6196,
-    "pure_prompt": "christmas collision of fire and water, psychedelic art"
+    "image_id": 6198,
+    "pure_prompt": "christmas dislocation, linear crystallographic defect, color"
   },
   "desktop": {
-    "image_id": 6197,
-    "pure_prompt": "christmas collision of fire and water, psychedelic art"
+    "image_id": 6200,
+    "pure_prompt": "christmas nostalgic landscape, comic, sunrise, cartoonish vector style"
   },
   "desktop-light": {
-    "image_id": 6195,
-    "pure_prompt": "christmas Groovy labyrinth"
+    "image_id": 6199,
+    "pure_prompt": "christmas draft the dream"
   }
 }
