@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6205,
-    "pure_prompt": "psychedelic planet, close-up"
+    "image_id": 6207,
+    "pure_prompt": "fractured time, dark, glitches, glow"
   },
   "desktop": {
-    "image_id": 6206,
-    "pure_prompt": "psychedelic planet, close-up"
+    "image_id": 6208,
+    "pure_prompt": "fractured time, dark, glitches, glow"
   },
   "desktop-light": {
-    "image_id": 6204,
-    "pure_prompt": "home of future and present"
+    "image_id": 6209,
+    "pure_prompt": "daytime,isometric,,,3d blender, civilization, past or future, hyperrealistic, HYPERLUMINECENSE"
   }
 }
