@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6198,
-    "pure_prompt": "christmas dislocation, linear crystallographic defect, color"
+    "image_id": 6202,
+    "pure_prompt": "psychedelic planet, close-up, cinematic"
   },
   "desktop": {
-    "image_id": 6200,
-    "pure_prompt": "christmas nostalgic landscape, comic, sunrise, cartoonish vector style"
+    "image_id": 6201,
+    "pure_prompt": "psychedelic planet, close-up, cinematic"
   },
   "desktop-light": {
-    "image_id": 6199,
-    "pure_prompt": "christmas draft the dream"
+    "image_id": 6203,
+    "pure_prompt": "fantastic abstract 3d graffiti, detailed, octane render, depth of field in graffiti"
   }
 }
