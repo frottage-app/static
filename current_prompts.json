@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6207,
-    "pure_prompt": "fractured time, dark, glitches, glow"
+    "image_id": 6211,
+    "pure_prompt": "leafs"
   },
   "desktop": {
-    "image_id": 6208,
-    "pure_prompt": "fractured time, dark, glitches, glow"
+    "image_id": 6210,
+    "pure_prompt": "jupiter clouds, close up, psychedelic colors"
   },
   "desktop-light": {
-    "image_id": 6209,
-    "pure_prompt": "daytime,isometric,,,3d blender, civilization, past or future, hyperrealistic, HYPERLUMINECENSE"
+    "image_id": 6212,
+    "pure_prompt": "frontrunning hypercatch"
   }
 }
