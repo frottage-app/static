@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6211,
-    "pure_prompt": "leafs"
+    "image_id": 6214,
+    "pure_prompt": "fluid pattern, matte color gradient, edge perspective"
   },
   "desktop": {
-    "image_id": 6210,
-    "pure_prompt": "jupiter clouds, close up, psychedelic colors"
+    "image_id": 6215,
+    "pure_prompt": "biomechanical landscape"
   },
   "desktop-light": {
-    "image_id": 6212,
-    "pure_prompt": "frontrunning hypercatch"
+    "image_id": 6213,
+    "pure_prompt": "intricate liquid abstract machine, color blocking"
   }
 }
