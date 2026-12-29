@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6218,
-    "pure_prompt": "meditating carrot"
+    "image_id": 6220,
+    "pure_prompt": "chaos"
   },
   "desktop": {
-    "image_id": 6217,
-    "pure_prompt": "meditating asparagus"
+    "image_id": 6219,
+    "pure_prompt": "chaos"
   },
   "desktop-light": {
-    "image_id": 6216,
-    "pure_prompt": "neo vortex, whimsical illustration, isometric"
+    "image_id": 6221,
+    "pure_prompt": "firewatch style, mountains, nature"
   }
 }
