@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6223,
+    "pure_prompt": "intricate abstract machine, colorful comic style"
+  },
+  "desktop": {
+    "image_id": 6222,
+    "pure_prompt": "intricate abstract machine, colorful comic style"
+  },
+  "desktop-light": {
+    "image_id": 6224,
+    "pure_prompt": "nostalgic playful landscape, comic, peaceful day"
+  }
+}
