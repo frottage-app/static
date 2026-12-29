@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6214,
-    "pure_prompt": "fluid pattern, matte color gradient, edge perspective"
+    "image_id": 6218,
+    "pure_prompt": "meditating carrot"
   },
   "desktop": {
-    "image_id": 6215,
-    "pure_prompt": "biomechanical landscape"
+    "image_id": 6217,
+    "pure_prompt": "meditating asparagus"
   },
   "desktop-light": {
-    "image_id": 6213,
-    "pure_prompt": "intricate liquid abstract machine, color blocking"
+    "image_id": 6216,
+    "pure_prompt": "neo vortex, whimsical illustration, isometric"
   }
 }
