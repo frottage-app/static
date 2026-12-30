@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6226,
+    "pure_prompt": "Dream computing"
+  },
+  "desktop": {
+    "image_id": 6225,
+    "pure_prompt": "Dream computing"
+  },
+  "desktop-light": {
+    "image_id": 6227,
+    "pure_prompt": "fata morgana, brightness overload"
+  }
+}
