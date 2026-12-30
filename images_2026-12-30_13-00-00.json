@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6228,
+    "pure_prompt": "splash screen, pixel art, other world"
+  },
+  "desktop": {
+    "image_id": 6230,
+    "pure_prompt": "splash screen, pixel art, other world"
+  },
+  "desktop-light": {
+    "image_id": 6229,
+    "pure_prompt": "adventure in a biomechanical landscape"
+  }
+}
