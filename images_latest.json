@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6237,
-    "pure_prompt": "new year intricate vital tree landscape, mighty, mystery, juicy"
+    "image_id": 6240,
+    "pure_prompt": "new year Psychedelic dark octane render artifacts"
   },
   "desktop": {
-    "image_id": 6239,
-    "pure_prompt": "new year intricate vital tree landscape, mighty, mystery, juicy"
+    "image_id": 6241,
+    "pure_prompt": "new year Psychedelic dark octane render artifacts"
   },
   "desktop-light": {
-    "image_id": 6238,
-    "pure_prompt": "new year rotten computers, pixel art, cute"
+    "image_id": 6242,
+    "pure_prompt": "new year broccoli outpost"
   }
 }
