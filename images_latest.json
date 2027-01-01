@@ -1,14 +1,14 @@
 {
   "mobile": {
-    "image_id": 6246,
-    "pure_prompt": "new year earthy crust"
+    "image_id": 6251,
+    "pure_prompt": "new year Fantasy illustration, magnificent, dreamy fairyland, fuchsia and terracotta background, flowing clouds and fog, Eastern style, intricate lines."
   },
   "desktop": {
-    "image_id": 6248,
-    "pure_prompt": "new year earthy crust"
+    "image_id": 6249,
+    "pure_prompt": "new year Fantasy illustration, magnificent, dreamy fairyland, brilliant green and sap green background, flowing clouds and fog, Eastern style, intricate lines."
   },
   "desktop-light": {
-    "image_id": 6247,
-    "pure_prompt": "new year Global Tyndall illumination, matte chrome oxide green on white shape and structure, cinematic"
+    "image_id": 6250,
+    "pure_prompt": "new year the tiny work of what we can"
   }
 }
