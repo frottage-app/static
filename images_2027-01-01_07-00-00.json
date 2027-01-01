@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6244,
+    "pure_prompt": "new year Holistic scene"
+  },
+  "desktop": {
+    "image_id": 6245,
+    "pure_prompt": "new year Holistic scene"
+  },
+  "desktop-light": {
+    "image_id": 6243,
+    "pure_prompt": "new year Voronoi conciousness"
+  }
+}
