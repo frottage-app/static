@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6253,
+    "pure_prompt": "Microsphere"
+  },
+  "desktop": {
+    "image_id": 6252,
+    "pure_prompt": "Microsphere"
+  },
+  "desktop-light": {
+    "image_id": 6254,
+    "pure_prompt": "Boring Ecosystem, mid day"
+  }
+}
