@@ -1,0 +1,14 @@
+{
+  "mobile": {
+    "image_id": 6257,
+    "pure_prompt": "Anticrepuscular Voronois"
+  },
+  "desktop": {
+    "image_id": 6256,
+    "pure_prompt": "Anticrepuscular Voronois"
+  },
+  "desktop-light": {
+    "image_id": 6255,
+    "pure_prompt": "safe nature zone, calm, ambient, post civilization, cliff"
+  }
+}
